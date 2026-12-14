@@ -120,12 +120,6 @@ Analyzes customer review distribution, satisfaction patterns, delivery performan
 
 ### Dashboard Preview
 
-*Add the actual screenshots of your three Power BI dashboard pages below.*
-
-| Executive Overview | Products & Sellers | Customer & Delivery |
-| :---: | :---: | :---: |
-| Add Screenshot 1 | Add Screenshot 2 | Add Screenshot 3 |
-
 ## 🛠️ Technology Stack
 
 | Technology | Purpose |
