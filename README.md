@@ -162,6 +162,9 @@ NexaCart-360/
 │   └── NexaCart360.pbix
 │
 ├── design/
+│   ├── bg_customer_delivery.png
+│   ├── bg_executive_overview.png
+│   └── bg_products_sellers.png
 │
 ├── requirements.txt
 └── .gitignore
