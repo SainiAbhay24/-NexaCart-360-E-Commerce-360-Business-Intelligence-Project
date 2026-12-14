@@ -120,8 +120,6 @@ Analyzes customer review distribution, satisfaction patterns, delivery performan
 
 ### Dashboard Preview
 
-## 🛠️ Technology Stack
-
 | Technology | Purpose |
 | :--- | :--- |
 | **Python** | Data processing and transformation |
